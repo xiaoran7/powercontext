@@ -75,4 +75,4 @@ typing-inspection==0.4.4 ; platform_machine == 'x86_64' and sys_platform == 'lin
 tzlocal==5.4.4 ; platform_machine == 'x86_64' and sys_platform == 'linux'
 urllib3==2.7.0 ; platform_machine == 'x86_64' and sys_platform == 'linux'
 uvicorn==0.53.0 ; platform_machine == 'x86_64' and sys_platform == 'linux'
-wcmatch==11.0.1 ; platform_machine == 'x86_64' and sys_platform == 'linux'
+wcmatch==13.0 ; platform_machine == 'x86_64' and sys_platform == 'linux'
